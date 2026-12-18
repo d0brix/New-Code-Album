@@ -1,0 +1,97 @@
+{
+  "title": "Зимняя дуга",
+  "artist": "Тёмный Силуэт",
+  "cover": "cover.webp",
+  "draft": true,
+  "tracks": [
+    {
+      "id": "01",
+      "title": "Нижняя улица",
+      "duration": "3:08",
+      "audio": "audio/01.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "02",
+      "title": "Чужие окна",
+      "duration": "3:29",
+      "audio": "audio/02.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "03",
+      "title": "Пока ты спишь",
+      "duration": "3:44",
+      "audio": "audio/03.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "04",
+      "title": "Обратный ход",
+      "duration": "5:40",
+      "audio": "audio/04.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "05",
+      "title": "Порог",
+      "duration": "4:05",
+      "audio": "audio/05.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null,
+      "instrumental": true
+    },
+    {
+      "id": "06",
+      "title": "Чужая подпись",
+      "duration": "5:15",
+      "audio": "audio/06.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "07",
+      "title": "Соседний двор",
+      "duration": "5:50",
+      "audio": "audio/07.mp3",
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "08",
+      "title": "Соль на стекле",
+      "duration": null,
+      "audio": null,
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "09",
+      "title": null,
+      "duration": null,
+      "audio": null,
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "10",
+      "title": null,
+      "duration": null,
+      "audio": null,
+      "lyricsRu": null,
+      "lyricsBg": null
+    },
+    {
+      "id": "11",
+      "title": null,
+      "duration": null,
+      "audio": null,
+      "lyricsRu": null,
+      "lyricsBg": null
+    }
+  ]
+}
