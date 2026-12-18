@@ -1,0 +1,15 @@
+{
+  "default": "novyy-kod",
+  "albums": [
+    {
+      "id": "novyy-kod",
+      "title": "Новый Код",
+      "manifest": "novyy-kod/album.json"
+    },
+    {
+      "id": "zimnyaya-duga",
+      "title": "Зимняя дуга",
+      "manifest": "zimnyaya-duga/album.json"
+    }
+  ]
+}

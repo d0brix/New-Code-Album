@@ -1,0 +1,88 @@
+{
+  "title": "Новый Код",
+  "artist": "Тёмный Силуэт",
+  "cover": "cover.png",
+  "draft": false,
+  "tracks": [
+    {
+      "id": "01",
+      "title": "Нулевая ночь",
+      "duration": "4:09",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/01%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9D%D0%A3%D0%9B%D0%95%D0%92%D0%90%D0%AF%20%D0%9D%D0%9E%D0%A7%D0%AC.mp3",
+      "lyricsRu": "lyrics/ru/01.txt",
+      "lyricsBg": "lyrics/bg/01.txt"
+    },
+    {
+      "id": "02",
+      "title": "Первый день",
+      "duration": "3:52",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/02%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9F%D0%95%D0%A0%D0%92%D0%AB%D0%99%20%D0%94%D0%95%D0%9D%D0%AC.mp3",
+      "lyricsRu": "lyrics/ru/02.txt",
+      "lyricsBg": "lyrics/bg/02.txt"
+    },
+    {
+      "id": "03",
+      "title": "Улица говорит",
+      "duration": "3:45",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/03%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%A3%D0%9B%D0%98%D0%A6%D0%90%20%D0%93%D0%9E%D0%92%D0%9E%D0%A0%D0%98%D0%A2.mp3",
+      "lyricsRu": "lyrics/ru/03.txt",
+      "lyricsBg": "lyrics/bg/03.txt"
+    },
+    {
+      "id": "04",
+      "title": "Красная нить",
+      "duration": "4:01",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/04%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9A%D0%A0%D0%90%D0%A1%D0%9D%D0%90%D0%AF%20%D0%9D%D0%98%D0%A2%D0%AC.mp3",
+      "lyricsRu": "lyrics/ru/04.txt",
+      "lyricsBg": "lyrics/bg/04.txt"
+    },
+    {
+      "id": "05",
+      "title": "По линии отца",
+      "duration": "4:18",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/05%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9F%D0%9E%20%D0%9B%D0%98%D0%9D%D0%98%D0%98%20%D0%9E%D0%A2%D0%A6%D0%90.mp3",
+      "lyricsRu": "lyrics/ru/05.txt",
+      "lyricsBg": "lyrics/bg/05.txt"
+    },
+    {
+      "id": "06",
+      "title": "Холод",
+      "duration": "3:57",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/06%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%A5%D0%9E%D0%9B%D0%9E%D0%94.mp3",
+      "lyricsRu": "lyrics/ru/06.txt",
+      "lyricsBg": "lyrics/bg/06.txt"
+    },
+    {
+      "id": "07",
+      "title": "Кухня молчит",
+      "duration": "4:06",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/07%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9A%D0%A3%D0%A5%D0%9D%D0%AF%20%D0%9C%D0%9E%D0%9B%D0%A7%D0%98%D0%A2.mp3",
+      "lyricsRu": "lyrics/ru/07.txt",
+      "lyricsBg": "lyrics/bg/07.txt"
+    },
+    {
+      "id": "08",
+      "title": "В воздухе",
+      "duration": "3:49",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/08%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%92%20%D0%92%D0%9E%D0%97%D0%94%D0%A3%D0%A5%D0%95.mp3",
+      "lyricsRu": "lyrics/ru/08.txt",
+      "lyricsBg": "lyrics/bg/08.txt"
+    },
+    {
+      "id": "09",
+      "title": "Гетто в голове",
+      "duration": "4:02",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/09%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%93%D0%95%D0%A2%D0%A2%D0%9E%20%D0%92%20%D0%93%D0%9E%D0%9B%D0%9E%D0%92%D0%95.mp3",
+      "lyricsRu": "lyrics/ru/09.txt",
+      "lyricsBg": "lyrics/bg/09.txt"
+    },
+    {
+      "id": "10",
+      "title": "Последний снег",
+      "duration": "4:11",
+      "audio": "https://raw.githubusercontent.com/d0brix/New-Code-Album/main/10%20-%20%D0%A2%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%A1%D0%B8%D0%BB%D1%83%D1%8D%D1%82%20-%20%D0%9F%D0%9E%D0%A1%D0%9B%D0%95%D0%94%D0%9D%D0%98%D0%99%20%D0%A1%D0%9D%D0%95%D0%93.mp3",
+      "lyricsRu": "lyrics/ru/10.txt",
+      "lyricsBg": "lyrics/bg/10.txt"
+    }
+  ]
+}
